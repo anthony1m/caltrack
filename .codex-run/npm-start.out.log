@@ -1,0 +1,6 @@
+
+> caltrack@0.1.0 start
+> node scripts/start-dev.js
+
+Backend already running on port 5000.
+Frontend already running on port 3000.
